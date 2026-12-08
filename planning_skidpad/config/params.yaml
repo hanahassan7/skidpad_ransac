@@ -1,9 +1,0 @@
-skidPadPathPlannerNode:
-  ros__parameters:
-    pathTopic: "/path"
-    # FakeSLAM cones: asurt_msgs/LandmarkArray, frame "map" (4.5 m forward view, accumulated)
-    conesTopic: "/map/global_cones"
-    # Car pose from SLAM/localization: nav_msgs/Odometry in frame "map".
-    # From carla_interface_config.yaml: ros2.topics.odom = "/odom" (absolute, so the
-    # "sim" namespace is NOT prepended). If `ros2 topic list` shows /sim/odom, use that.
-    stateTopic: "/odom"
